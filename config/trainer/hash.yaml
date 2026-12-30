@@ -1,0 +1,10 @@
+# Profile for discrete hash-code prediction and item scoring.
+$$import: _catalog.yaml
+
+encoder:
+  representations: [hash_content]
+
+decoder:
+  targets:
+    - representation: hash_content
+      decoding: {mode: parallel}

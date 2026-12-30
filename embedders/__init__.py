@@ -1,0 +1,64 @@
+"""Mark the embedding package scanned by the model registry.
+
+Concrete providers are discovered by filename and class name.
+"""
+
+from embedders.base_model import BaseModel
+from embedders.bert_model import BertBaseModel, BertLargeModel, BertModel, EncoderModel, RecformerModel
+from embedders.causal_lm_model import (
+    CausalLMModel,
+    GLM4th9bModel,
+    GLMModel,
+    Llama1Model,
+    Llama2Model,
+    Llama3Model,
+    LlamaModel,
+    Mistral7bModel,
+    MistralModel,
+    Opt1bModel,
+    Opt350mModel,
+    OptModel,
+    Phi2th3bModel,
+    Phi3th7bModel,
+    PhiModel,
+    Qwen2th7bModel,
+    QwenModel,
+    Recgpt7bModel,
+    RecgptModel,
+)
+from embedders.e5_model import E5BaseModel, E5LargeModel, E5Model
+from embedders.seq2seq_model import P5BeautyModel, P5Model, Seq2SeqEncoderModel
+
+__all__ = [
+    'BaseModel',
+    'BertBaseModel',
+    'BertLargeModel',
+    'BertModel',
+    'CausalLMModel',
+    'E5BaseModel',
+    'E5LargeModel',
+    'E5Model',
+    'EncoderModel',
+    'GLM4th9bModel',
+    'GLMModel',
+    'Llama1Model',
+    'Llama2Model',
+    'Llama3Model',
+    'LlamaModel',
+    'Mistral7bModel',
+    'MistralModel',
+    'Opt1bModel',
+    'Opt350mModel',
+    'OptModel',
+    'P5BeautyModel',
+    'P5Model',
+    'Phi2th3bModel',
+    'Phi3th7bModel',
+    'PhiModel',
+    'Qwen2th7bModel',
+    'QwenModel',
+    'RecformerModel',
+    'Recgpt7bModel',
+    'RecgptModel',
+    'Seq2SeqEncoderModel',
+]

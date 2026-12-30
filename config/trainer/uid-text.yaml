@@ -1,0 +1,10 @@
+# UID prediction with item text in the encoder history.
+$$import: _catalog.yaml
+
+encoder:
+  representations: [uid, text]
+
+decoder:
+  targets:
+    - representation: uid
+      decoding: {mode: flat}

@@ -1,0 +1,2 @@
+# Optional pretrained recommender backbone aliases. The scratch model uses no alias.
+# llama = 3:meta-llama/Meta-Llama-3-8B

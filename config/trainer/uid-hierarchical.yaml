@@ -1,0 +1,12 @@
+# UID prediction with a hierarchical catalog decoder.
+$$import: _catalog.yaml
+
+encoder:
+  representations: [uid_hierarchical]
+
+decoder:
+  targets:
+    - representation: uid_hierarchical
+      decoding:
+        mode: hierarchical
+        topk: ${uid_cluster_topk:20}$

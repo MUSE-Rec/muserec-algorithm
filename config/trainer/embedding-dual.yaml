@@ -1,0 +1,10 @@
+# Profile for combining content and collaborative embedding views.
+$$import: _catalog.yaml
+
+encoder:
+  representations: [uid, embedding_content, embedding_collaborative]
+
+decoder:
+  targets:
+    - representation: uid
+      decoding: {mode: flat}

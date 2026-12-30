@@ -1,0 +1,31 @@
+# Settings for optional hierarchical UID assets built from training histories.
+data:
+  name: ${data}$
+  levels: ${uid_cluster_levels:auto}$
+
+embedding:
+  source: ${cluster_embedding_source:collaborative}$
+  content_model: ${cluster_content_model:null}$
+  content_reduce_dim: ${cluster_content_reduce_dim:128}$
+  normalize_blocks: ${cluster_normalize_blocks:true}$
+  mix_alpha: ${cluster_mix_alpha:0.5}$
+
+word2vec:
+  vector_size: ${cluster_vector_size:64}$
+  window: ${cluster_window:5}$
+  patience: ${cluster_patience:5}$
+  sg: ${cluster_sg:1}$
+  negative: ${cluster_negative:5}$
+  min_count: ${cluster_min_count:1}$
+  workers: ${cluster_workers:4}$
+  seed: ${cluster_seed:42}$
+  max_epochs: ${cluster_max_epochs:100}$
+  learning_rate: ${cluster_learning_rate:0.003}$
+  batch_size: ${cluster_word2vec_batch_size:8192}$
+  valid_batch_size: ${cluster_valid_batch_size:16384}$
+  min_delta: ${cluster_min_delta:0.0001}$
+
+cluster:
+  batch_size: ${cluster_batch_size:4096}$
+  max_iter: ${cluster_max_iter:100}$
+  n_init: ${cluster_n_init:10}$

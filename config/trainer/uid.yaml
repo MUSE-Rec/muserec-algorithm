@@ -1,0 +1,9 @@
+# UID-only scratch baseline for next-item recommendation.
+$$import: _catalog.yaml
+
+decoder:
+  targets:
+    - representation: uid
+      decoding:
+        mode: ${uid_decoding:flat}$
+        topk: ${uid_cluster_topk:null}$
